@@ -1,0 +1,191 @@
+{
+  "PRE-AI (no delegation, f=0)": {
+    "bottleneck_stage": "S2",
+    "max_rho": 0.3,
+    "S6_rho": 0.3,
+    "table": [
+      {
+        "stage": "S1",
+        "work_h": 2.5,
+        "servers": 3,
+        "rho": 0.25,
+        "bottleneck": false
+      },
+      {
+        "stage": "S2",
+        "work_h": 3.0,
+        "servers": 3,
+        "rho": 0.3,
+        "bottleneck": true
+      },
+      {
+        "stage": "S3",
+        "work_h": 1.2,
+        "servers": 3,
+        "rho": 0.12,
+        "bottleneck": false
+      },
+      {
+        "stage": "S4",
+        "work_h": 1.0,
+        "servers": 3,
+        "rho": 0.1,
+        "bottleneck": false
+      },
+      {
+        "stage": "S5",
+        "work_h": 2.0,
+        "servers": 3,
+        "rho": 0.2,
+        "bottleneck": false
+      },
+      {
+        "stage": "S6",
+        "work_h": 12.0,
+        "servers": 12,
+        "rho": 0.3,
+        "bottleneck": true
+      },
+      {
+        "stage": "S7",
+        "work_h": 0.4,
+        "servers": 2,
+        "rho": 0.06,
+        "bottleneck": false
+      },
+      {
+        "stage": "S8",
+        "work_h": 0.3,
+        "servers": 2,
+        "rho": 0.045,
+        "bottleneck": false
+      }
+    ]
+  },
+  "POST-AI (full delegation, f=0)": {
+    "bottleneck_stage": "S6",
+    "max_rho": 0.115,
+    "S6_rho": 0.115,
+    "table": [
+      {
+        "stage": "S1",
+        "work_h": 0.2,
+        "servers": 3,
+        "rho": 0.02,
+        "bottleneck": false
+      },
+      {
+        "stage": "S2",
+        "work_h": 0.099,
+        "servers": 3,
+        "rho": 0.0099,
+        "bottleneck": false
+      },
+      {
+        "stage": "S3",
+        "work_h": 0.36,
+        "servers": 3,
+        "rho": 0.036,
+        "bottleneck": false
+      },
+      {
+        "stage": "S4",
+        "work_h": 0.4,
+        "servers": 3,
+        "rho": 0.04,
+        "bottleneck": false
+      },
+      {
+        "stage": "S5",
+        "work_h": 0.3,
+        "servers": 3,
+        "rho": 0.03,
+        "bottleneck": false
+      },
+      {
+        "stage": "S6",
+        "work_h": 4.6,
+        "servers": 12,
+        "rho": 0.115,
+        "bottleneck": true
+      },
+      {
+        "stage": "S7",
+        "work_h": 0.4,
+        "servers": 2,
+        "rho": 0.06,
+        "bottleneck": false
+      },
+      {
+        "stage": "S8",
+        "work_h": 0.3,
+        "servers": 2,
+        "rho": 0.045,
+        "bottleneck": false
+      }
+    ]
+  },
+  "POST-AI + friction f* (optimal x)": {
+    "bottleneck_stage": "S6",
+    "max_rho": 0.2075,
+    "S6_rho": 0.2075,
+    "table": [
+      {
+        "stage": "S1",
+        "work_h": 0.2,
+        "servers": 3,
+        "rho": 0.02,
+        "bottleneck": false
+      },
+      {
+        "stage": "S2",
+        "work_h": 0.099,
+        "servers": 3,
+        "rho": 0.0099,
+        "bottleneck": false
+      },
+      {
+        "stage": "S3",
+        "work_h": 0.36,
+        "servers": 3,
+        "rho": 0.036,
+        "bottleneck": false
+      },
+      {
+        "stage": "S4",
+        "work_h": 0.4,
+        "servers": 3,
+        "rho": 0.04,
+        "bottleneck": false
+      },
+      {
+        "stage": "S5",
+        "work_h": 0.3,
+        "servers": 3,
+        "rho": 0.03,
+        "bottleneck": false
+      },
+      {
+        "stage": "S6",
+        "work_h": 8.299,
+        "servers": 12,
+        "rho": 0.2075,
+        "bottleneck": true
+      },
+      {
+        "stage": "S7",
+        "work_h": 0.4,
+        "servers": 2,
+        "rho": 0.06,
+        "bottleneck": false
+      },
+      {
+        "stage": "S8",
+        "work_h": 0.3,
+        "servers": 2,
+        "rho": 0.045,
+        "bottleneck": false
+      }
+    ]
+  }
+}

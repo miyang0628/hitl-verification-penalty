@@ -227,3 +227,54 @@ added on publication.
 ## License
 
 Released under the MIT License. See `LICENSE`.
+
+---
+
+## 2026 revision (JORS major revision, submission 265369507)
+
+The `revision2026/` directory contains the additional experiments requested by the
+referees, with portable paths (run from anywhere; outputs land in
+`revision2026/results/` and `revision2026/figures/`).
+
+```
+revision2026/
+├── README.md                 # detailed referee-point -> evidence mapping
+├── literature_map.md         # supporting references collected for the response
+├── scripts/
+│   ├── model_core.py         # reproduces the published baseline exactly
+│   ├── exp_A_servicelevel.py # R1.1/R2.2: service-level re-optimisation + strict stability (R2.6)
+│   ├── exp_B_stages.py       # R1.4/R2.1: 8-stage bottleneck-migration evidence
+│   ├── exp_C_sim.py          # R1.6/R2.3: optimised policy injected into the DES (40 reps + CI)
+│   ├── exp_DEF.py            # R1.3/R2.4 error funcs; R2.5 policy comparison; R1.5 grid/scale
+│   └── make_figures.py       # regenerates figures R1-R4
+├── results/*.json            # machine-readable results
+└── figures/R1-R4.{pdf,png}   # revision figures
+```
+
+Run the full revision pipeline:
+
+```bash
+pip install -r requirements.txt
+cd revision2026/scripts
+python3 model_core.py          # baseline check: f*=5.40, c*=2, E[S]=6.658, rho=0.9987
+python3 exp_A_servicelevel.py  # must run before B and C (they read its output)
+python3 exp_B_stages.py
+python3 exp_C_sim.py
+python3 exp_DEF.py
+python3 make_figures.py
+```
+
+### Revision headline numbers
+
+| Quantity | Value |
+|---|---|
+| Published optimum waiting time (rho=0.9987) | W_q ≈ 2,129 h (not deployable) |
+| Service-level optimum (rho ≤ 0.85) | f*=8.2, c*=3, E[S]=8.30 h, W_q=9.4 h |
+| Bottleneck ratio (review / next stage) | pre-AI 4.0× → post-AI 11.5× → +friction 20.8× |
+| Optimised policy in DES | analytic W_q inside 95% CI for all policies (err 0.1–1.4%) |
+| Policy comparison total cost | proposed 3.72 < human-only 5.00 < optimal-no-friction 7.00 < fixed+friction 9.00 < existing-AI 16.20 |
+| Error-reduction form sensitivity | f* ranges 3.3–8.2; interior optimum and complementarity invariant |
+| Strict-stability staffing | c*(f) = min{c : lambda·E[S(f)]/c < rho_max}, rho_max < 1 |
+
+All random seeds are fixed (0–39). Every number in the response letter is produced by
+these scripts.

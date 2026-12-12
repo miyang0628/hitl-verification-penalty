@@ -1,0 +1,47 @@
+[
+  {
+    "policy": "Human-only (no AI)",
+    "ES": 12.0,
+    "c": 5,
+    "rho": 0.72,
+    "Wq": 2.93,
+    "err_exposure": 0.0,
+    "total_cost": 5.0
+  },
+  {
+    "policy": "Existing AI-assisted (full deleg, f=0)",
+    "ES": 4.6,
+    "c": 2,
+    "rho": 0.69,
+    "Wq": 3.482,
+    "err_exposure": 2.85,
+    "total_cost": 16.2
+  },
+  {
+    "policy": "Fixed full delegation + friction f*",
+    "ES": 18.622,
+    "c": 7,
+    "rho": 0.7981,
+    "Wq": 5.289,
+    "err_exposure": 0.3098,
+    "total_cost": 9.0044
+  },
+  {
+    "policy": "Optimal delegation, no friction",
+    "ES": 6.7,
+    "c": 3,
+    "rho": 0.67,
+    "Wq": 2.532,
+    "err_exposure": 0.825,
+    "total_cost": 7.0
+  },
+  {
+    "policy": "Proposed (optimal x*, friction f*)",
+    "ES": 8.299,
+    "c": 3,
+    "rho": 0.8299,
+    "Wq": 9.435,
+    "err_exposure": 0.0897,
+    "total_cost": 3.7231
+  }
+]
