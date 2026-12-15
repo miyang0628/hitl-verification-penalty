@@ -274,6 +274,7 @@ python3 make_figures.py
 | Optimised policy in DES | analytic W_q inside 95% CI for all policies (err 0.1–1.4%) |
 | Policy comparison total cost | proposed 3.72 < human-only 5.00 < optimal-no-friction 7.00 < fixed+friction 9.00 < existing-AI 16.20 |
 | Error-reduction form sensitivity | f* ranges 3.3–8.2; interior optimum and complementarity invariant |
+| Production scale (lambda=1.8) | c*=13 (rho<=0.85) / 12 (rho<=0.90); structural conclusions scale-invariant; pooling lowers f* (8.2->4.6) and W_q (9.4h->1.2h) |
 | Strict-stability staffing | c*(f) = min{c : lambda·E[S(f)]/c < rho_max}, rho_max < 1 |
 
 All random seeds are fixed (0–39). Every number in the response letter is produced by

@@ -1,0 +1,44 @@
+{
+  "published_rho": 0.9987,
+  "policies": [
+    {
+      "policy": "rho_cap_0.85",
+      "ES_star": 8.299,
+      "c": 3,
+      "rho": 0.8299,
+      "cs2": 0.668,
+      "wq_analytic": 9.4469,
+      "wq_sim": 9.4343,
+      "ci_half": 0.2437,
+      "in_ci": true,
+      "err_pct": -0.133,
+      "reps": 40
+    },
+    {
+      "policy": "wq_cap_8h",
+      "ES_star": 8.114,
+      "c": 3,
+      "rho": 0.8114,
+      "cs2": 0.668,
+      "wq_analytic": 7.9635,
+      "wq_sim": 7.9788,
+      "ci_half": 0.1857,
+      "in_ci": true,
+      "err_pct": 0.191,
+      "reps": 40
+    },
+    {
+      "policy": "wait_cost_obj",
+      "ES_star": 7.426,
+      "c": 3,
+      "rho": 0.7426,
+      "cs2": 0.668,
+      "wq_analytic": 4.462,
+      "wq_sim": 4.5247,
+      "ci_half": 0.084,
+      "in_ci": true,
+      "err_pct": 1.405,
+      "reps": 40
+    }
+  ]
+}
